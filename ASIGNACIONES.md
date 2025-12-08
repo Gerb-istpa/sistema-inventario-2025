@@ -14,13 +14,13 @@
 
 ### 1. Clonar el Repositorio
 ```bash
-git clone https://github.com/TU-USUARIO/sistema-inventario-2025.git
-cd sistema-inventario-2025
+git clone [nombre_repositorio]
+
 ```
 
 ### 2. Cambiar a tu Rama Asignada
 ```bash
-# Ejemplo para Lizarzabur:
+# Ejemplo para Lizarzaburu:
 git checkout Lizarzaburu/models
 ```
 
