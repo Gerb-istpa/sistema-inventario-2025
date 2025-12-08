@@ -30,7 +30,7 @@ cd sistema-inventario-2025
 ```
 
 ### 3. Estructura del proyecto
-
+```
 SISTEMA_INVENTARIO/
 ├── src/
 │ └── mi_proyecto/
@@ -39,7 +39,7 @@ SISTEMA_INVENTARIO/
 │ │ ├── services/ → Lógica de negocio
 │ │ ├── utils/ → Funciones auxiliares
 │ └── tests/ → Pruebas del sistema
-
+```
 ### 4. Crear ramas del proyecto
 
 #### 4.1 Ramas del proyecto
