@@ -41,20 +41,12 @@ git commit -m "Descripción de lo que hiciste"
 git push origin NOMBRE-DE-TU-RAMA
 ```
 
-## 🎯 Fecha de Entrega
-**[COLOCA AQUÍ LA FECHA]**
-
-## ✅ Criterios de Evaluación
-- Código funcional
-- Buenas prácticas de Python
-- Commits con mensajes claros
-- Documentación en el código (comentarios)
 
 ## ✅ Comandos de apoyo
 
 ### ver info
 ```bash
-git status
+   git status
 ```
 ### Ver todas tus ramas:
 ```bash
@@ -74,9 +66,21 @@ git status
 ```
 ### Cambiarte a la rama
 ```bash
-    git checkout lizarzaburu/models
+    git checkout [Nombre_Rama]
 ```
 ### Eliminar a la rama
 ```bash
     git branch -d nombre-rama
 ```
+### Subir la rama a GitHub
+```bash
+    git push -u origin [Nombre_Rama]
+```
+## 🎯 Fecha de Entrega
+**[COLOCA AQUÍ LA FECHA]**
+
+## ✅ Criterios de Evaluación
+- Código funcional
+- Buenas prácticas de Python
+- Commits con mensajes claros
+- Documentación en el código (comentarios)
