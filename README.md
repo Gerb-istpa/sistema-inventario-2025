@@ -114,7 +114,7 @@ git commit -m "Descripción de lo que hiciste"
 ### 6. Subir Cambios
 
 ```bash
-git push origin NOMBRE-DE-TU-RAMA
+git push origin [NOMBRE-DE-TU-RAMA]
 ```
 
 ## ✅ Comandos de apoyo
