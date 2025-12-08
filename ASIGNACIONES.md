@@ -1,3 +1,10 @@
+# Sistema de Inventario 2025
+
+Proyecto integrador para aprender Git y Python mediante el desarrollo modular de un sistema de inventario.
+
+## 🎯 Objetivo
+Desarrollar un sistema de inventario modular donde cada estudiante trabaja en una rama específica.
+
 # 📋 Asignación de Ramas y Responsabilidades
 
 ## Estudiantes y sus Ramas
@@ -9,18 +16,70 @@
 | `Escobedo/services` | Escobedo | `src/mi_proyecto/services/` | `__init__.py`, `reportes.py` | Crear clase para generar reportes del inventario |
 | `Mallma/utils` | Mallma | `src/mi_proyecto/utils/` | `__init__.py` | Crear funciones auxiliares (validaciones, formateo, etc.) |
 | `Tantavilca/tests` | Tantavilca | `src/mi_proyecto/tests/` | `main.py`, `main1.py` | Crear programas de prueba que integren todos los módulos |
+## 📝 Instrucciones para lider Grupo
+### 1. Crear el Repositorio
 
+### 2. Clonar el Repositorio en su equipo
+```bash
+git clone [Nombre_repositorio]
+cd sistema-inventario-2025
+```
+
+### 3. Estructura  del proyecto
+
+SISTEMA_INVENTARIO/
+├── src/
+│   └── mi_proyecto/
+│   │  ├── models/          → Clases del dominio
+│   │  ├── repositories/    → Acceso a datos
+│   │   ├── services/       → Lógica de negocio
+│   │   ├── utils/          → Funciones auxiliares
+│   └── tests/              → Pruebas del sistema
+
+### 4. Crear ramas del proyecto
+#### 4.1 Ramas del proyecto
+- `main` - Rama principal (estructura proyecto) - Integración de todas las ramas
+- `Lizarzaburu/models` - Implementación de modelos
+- `Pascacio/repositories` - Implementación de repositorios
+- `Escobedo/services` - Implementación de servicios
+- `Mallma/utils` - Implementación de utilidades
+- `Tantavilca/tests` - Implementación de pruebas 
+
+#### 4.2 Crear ramas del proyecto
+```bash
+    git branch lizarzaburu/models
+    git branch Pascacio/repositorie
+    git branch Escobedo/services
+    git branch Mallma/utils
+    git branch Tantavilca/tests
+```
+#### 4.3 Cambiarte a la rama
+
+``` bash 
+    #sintaxis
+    git checkout [Nombre_repositorio]
+     #Ejemplo
+    git checkout lizarzaburu/models
+```
+### 5. Agregar colaboradores en GitHub
+``` bash 
+    •	Ve a tu repo en GitHub
+    •	Settings → Collaborators → Add people
+    •	Busca por usuario o email: pascacio@email.com
+    •	Ellos aceptan la invitación
+
+```
 ## 📝 Instrucciones para Estudiantes
 
-### 1. Clonar el Repositorio
+### 1. Clonar el Repositorio en su equipo
 ```bash
-git clone https://github.com/TU-USUARIO/sistema-inventario-2025.git
+git clone [Nombre_repositorio]
 cd sistema-inventario-2025
 ```
 
 ### 2. Cambiar a tu Rama Asignada
 ```bash
-# Ejemplo para Lizarzabur:
+# Ejemplo para Lizarzaburu:
 git checkout Lizarzaburu/models
 ```
 
@@ -58,5 +117,9 @@ git status
 ```
 ### ver ramas
 ```bash
-git branch
+    # Locales
+    git branch
+
+    # Locales y remotas
+    git branch -a
 ```
