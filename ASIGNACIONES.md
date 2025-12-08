@@ -56,7 +56,27 @@ git push origin NOMBRE-DE-TU-RAMA
 ```bash
 git status
 ```
-### ver ramas
+### Ver todas tus ramas:
 ```bash
-git branch
+    # Locales
+    git branch
+
+    # Locales y remotas
+    git branch -a
+```
+### Crear la rama
+```bash
+    git branch Lizarzaburu/models
+    git branch Pascacio/repositories
+    git branch Escobedo/services
+    git branch Mallma/utils
+    git branch Tantavilca/tests
+```
+### Cambiarte a la rama
+```bash
+    git checkout lizarzaburu/models
+```
+### Eliminar a la rama
+```bash
+    git branch -d nombre-rama
 ```
