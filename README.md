@@ -30,6 +30,7 @@ cd sistema-inventario-2025
 ```
 
 ### 3. Estructura del proyecto
+
 ```
 SISTEMA_INVENTARIO/
 ├── src/
@@ -39,7 +40,15 @@ SISTEMA_INVENTARIO/
 │ │ ├── services/ → Lógica de negocio
 │ │ ├── utils/ → Funciones auxiliares
 │ └── tests/ → Pruebas del sistema
+│ └──README.md
+
+solo Crear en Rama main esta estrucutura
+SISTEMA_INVENTARIO/
+├── src/
+│ └──README.md
+
 ```
+
 ### 4. Crear ramas del proyecto
 
 #### 4.1 Ramas del proyecto
@@ -54,8 +63,8 @@ SISTEMA_INVENTARIO/
 #### 4.2 Crear ramas del proyecto
 
 ```bash
-    git branch lizarzaburu/models
-    git branch Pascacio/repositorie
+    git branch Lizarzaburu/models
+    git branch Pascacio/repositories
     git branch Escobedo/services
     git branch Mallma/utils
     git branch Tantavilca/tests
@@ -67,7 +76,22 @@ SISTEMA_INVENTARIO/
     #sintaxis
     git checkout [Nombre_repositorio]
      #Ejemplo
-    git checkout lizarzaburu/models
+    git checkout Lizarzaburu/models
+    git checkout Pascacio/repositories
+    git checkout Mallma/utils
+    git checkout Tantavilca/tests
+    git checkout Escobedo/services
+    git checkout main  # Volver a main
+```
+
+#### 4.4 Subir ramas al Github
+
+```bash
+    #Ejemplo
+     git add .
+     git commit -m "Subiendo rama Lizarzaburu"
+     git push -u origin Lizarzaburu/models
+
 ```
 
 ### 5. Agregar colaboradores en GitHub
@@ -78,6 +102,21 @@ SISTEMA_INVENTARIO/
     •   Busca por usuario o email: pascacio@email.com
     •   Ellos aceptan la invitación
 
+```
+
+### 6. Realizar Merge
+
+```bash
+# al final cuando todos temrines de subir su parte del proyecto se hace el merge
+# el merge se hace en la rama main
+    git merge lizarzaburu/models
+    git merge Pascacio/repositories
+    git merge Mallma/utils
+    git merge checkout Tantavilca/tests
+    git merge checkout Escobedo/services
+
+    # Subir main actualizado
+    git push origin main
 ```
 
 ## 📝 Instrucciones para Estudiantes
@@ -134,20 +173,37 @@ git status
     # Locales y remotas
     git branch -a
 ```
+
+### Eliminar ramas ramas
+
+```bash
+    #En local:
+
+    git branch -d nombre-rama
+
+    # En GitHub:
+    git push origin --delete nombre-rama
+
+    # Forzar eliminación local (si tiene cambios sin mergear):
+    git branch -D nombre-rama
+
+```
+
 ### Limpiar consola
 
 ```bash
    clear
-``
+```
+
 ## 🎯 Fecha de Entrega
 
 **[17/12/2025]**
 
 ## ✅ Criterios de Evaluación
 
+```
 - Código funcional
 - Buenas prácticas de Python
 - Commits con mensajes claros
 - Documentación en el código (comentarios)
-
-
+```
